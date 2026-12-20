@@ -3,7 +3,7 @@
 | Mục | Nội dung |
 |---|---|
 | Hệ thống | CRM - Anh Tester Demo (nền tảng Perfex CRM, phiên bản asset `v=3.4.2`) |
-| Base URL | https://crm.anhtester.com |
+| Base URL | https://crm.anhtester.com |qwqwqwqwqwqw
 | Module | Authentication – Login (Customer Portal & Admin/Staff) |
 | Phiên bản tài liệu | 1.0 |
 | Ngày lập | 2026-12-20 |
